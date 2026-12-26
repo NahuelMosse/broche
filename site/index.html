@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Broche, lavandería a domicilio en Rosario</title>
+<meta name="description" content="Pasamos a buscar tu ropa, la secamos al sol y en 48 horas te la devolvemos doblada. Desde $9.500 la bolsa.">
+<meta name="theme-color" content="#F3BF45">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Broche, lavandería a domicilio en Rosario">
+<meta property="og:description" content="Pasamos a buscar tu ropa, la secamos al sol y en 48 horas te la devolvemos doblada. Desde $9.500 la bolsa.">
+<meta property="og:url" content="https://nahuelmosse.github.io/broche/">
+<meta property="og:image" content="https://nahuelmosse.github.io/broche/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Sansita"; src: url("assets/sansita-black-latin.woff2") format("woff2"); font-weight: 900; }
+@font-face { font-family: "Asap"; src: url("assets/asap-latin.woff2") format("woff2"); font-weight: 100 900; }
+:root { --ink: #2A1023; --field: #F3BF45; --sheet: #FFFDF6; --margin: 16px; --ease: cubic-bezier(.22, 1, .36, 1); }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--field); color: var(--ink); font: 500 1rem/1.35 "Asap", sans-serif; -webkit-text-size-adjust: 100%; }
+body, h1, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+
+.first { position: relative; display: flex; flex-direction: column; min-height: 100svh; overflow: clip; }
+.bar { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; height: 60px; padding: 0 var(--margin); }
+.bar svg { display: block; height: 42px; width: auto; overflow: visible; }
+.bar nav { display: flex; gap: 28px; font-weight: 600; }
+.bar nav a { display: grid; align-content: center; min-height: 44px; }
+.bar nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.bar nav a:not(:last-child) { display: none; }
+
+.words { position: relative; z-index: 2; padding: 8px var(--margin) 0; pointer-events: none; }
+h1 { font: 900 clamp(2.75rem, 13.4vw, 4.5rem)/.9 "Sansita", serif; letter-spacing: -.015em; text-wrap: balance; }
+.offer { margin-top: 14px; max-width: 30em; font-size: 1.125rem; line-height: 1.32; text-wrap: pretty; }
+
+.yard, .yard canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.yard img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
+
+.order { position: relative; z-index: 2; margin-top: auto; padding: 0 var(--margin) max(16px, env(safe-area-inset-bottom)); }
+.cta {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; padding: 12px 20px;
+  border-radius: 14px; background: var(--ink); color: var(--field); pointer-events: auto; touch-action: manipulation; transition: transform .16s var(--ease);
+}
+.cta strong { display: block; font: 900 1.75rem/1 "Sansita", serif; }
+.cta span span { display: block; margin-top: 5px; font-weight: 500; }
+.cta svg { flex: none; width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; transition: transform .3s var(--ease); }
+.cta:active { transform: scale(.97); }
+.today { margin-top: 12px; text-align: center; font-weight: 600; }
+@media (hover: hover) { .cta:hover svg { transform: translateX(6px); } }
+
+@media (max-width: 839px) and (max-height: 700px) { h1 { font-size: 2.6rem; } .offer { font-size: 1rem; margin-top: 8px; } .today { display: none; } }
+
+/* On a wide screen the words stand on the free half of the wall. */
+@media (min-width: 840px) {
+  :root { --margin: clamp(32px, 4.2vw, 120px); --unit: min(1vw, 1.72svh); }
+  .bar { height: clamp(64px, 9.5svh, 130px); }
+  .bar svg { height: clamp(46px, calc(var(--unit) * 4.6), 110px); }
+  .bar nav { gap: calc(var(--unit) * 2.8); font-size: max(1rem, calc(var(--unit) * 1.15)); }
+  .bar nav a:not(:last-child) { display: grid; }
+  .words { width: 50%; margin-top: auto; padding-top: 0; }
+  h1 { font-size: calc(var(--unit) * 7); line-height: .88; }
+  .offer { margin-top: calc(var(--unit) * 1.7); max-width: 25em; font-size: max(1.0625rem, calc(var(--unit) * 1.45)); }
+  .order { width: 50%; margin-top: 0; padding-top: calc(var(--unit) * 2.2); padding-bottom: clamp(36px, 7svh, 110px); pointer-events: none; }
+  .cta { width: fit-content; gap: calc(var(--unit) * 2.6); min-height: calc(var(--unit) * 6.4); padding: calc(var(--unit) * 1.1) calc(var(--unit) * 1.8); border-radius: calc(var(--unit) * 1.1); }
+  .cta strong { font-size: calc(var(--unit) * 2.3); }
+  .cta span span { font-size: max(1rem, calc(var(--unit) * 1.15)); }
+  .cta svg { width: calc(var(--unit) * 2.6); height: calc(var(--unit) * 2.6); }
+  .today { margin-top: calc(var(--unit) * 1.1); text-align: left; font-size: max(1rem, calc(var(--unit) * 1.15)); }
+}
+@media (prefers-reduced-motion: reduce) { .cta, .cta svg { transition: none; } }
+</style>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<main>
+<div class="first">
+  <div class="yard">
+    <picture><source media="(min-width: 840px)" srcset="assets/wide-photo.webp"><img src="assets/tall-photo.webp" alt="Una sábana blanca, una remera roja y un repasador a cuadros colgados al sol con broches de madera, contra una pared amarilla."></picture>
+    <canvas aria-hidden="true"></canvas>
+  </div>
+  <header class="bar">
+    <a href="#" aria-label="Broche, inicio"><svg class="lockup" viewBox="6 14 836 168" aria-hidden="true"><path class="sock" fill="#FFFDF6" d="M190 84C190 98 178 100 178 112V142Q178 158 193 161L226 167Q241 169 243 155Q245 143 233 138L221 133Q216 131 216 125V112C216 100 204 98 203 84Z"/><g transform="rotate(20 118 60)"><path fill="#E2361B" d="M114 30L166 43L196 45Q203 45.5 203 52V58.4H168L122 50ZM114 90L166 77L196 75Q203 74.5 203 68V61.6H168L122 70Z"/><circle cx="165" cy="60" r="10.5" fill="#FFFDF6"/><circle cx="165" cy="60" r="4.8" fill="#E2361B"/></g>
+<path fill="#2A1023" d="M134 56C134 76 140 84 140 108C140 134 118 150 88 150C56 150 34 130 34 100C34 60 66 16 102 16C121 16 134 34 134 56ZM6 74H50V104H6ZM64 140H80V178H64ZM98 140H114V178H98Z"/><circle cx="108" cy="48" r="8.5" fill="#FFFDF6"/><path class="word" fill="#2A1023" transform="translate(276 48) scale(.2675)" d="M1902 486C1794 479 1714 388 1698 255C1685 142 1739 75 1848 68C1948 62 2021 108 2033 186C2045 254 2012 280 1907 284C1877 285 1878 285 1881 292C1893 315 1933 327 1968 318C1991 311 2007 300 2027 277C2034 270 2035 270 2087 343C2106 369 2105 367 2101 377C2077 442 1988 492 1902 486ZM1624 481C1571 473 1543 412 1532 278C1530 242 1523 229 1509 229C1493 229 1490 257 1501 322C1507 356 1516 389 1527 416C1530 423 1533 431 1534 434L1536 439L1533 442C1514 463 1456 480 1414 478C1373 475 1360 464 1350 418C1347 405 1345 401 1344 404C1327 452 1258 485 1188 479C1108 472 1055 426 1033 344C1030 332 1028 329 1028 333C1008 420 961 465 876 477C741 495 648 416 651 284C652 259 653 253 657 233C660 221 660 221 652 231C640 245 635 247 621 242C602 236 592 240 588 255C581 279 595 353 619 415C625 433 625 433 616 439C570 466 478 477 441 458C415 445 411 432 409 358C406 294 406 293 402 314C379 428 287 487 150 477C55 470 7 437 1 375C0 365 1 7 2 2L2 0L92 -0C167 -0 182 0 183 1C183 2 183 12 182 24C180 76 179 103 179 104C180 104 183 102 186 99C207 79 232 71 270 71C330 70 369 93 392 142L396 150L397 143C397 139 397 128 396 119C394 91 395 86 401 80C407 74 406 74 482 74L550 74L554 77C560 80 561 85 561 97C561 110 561 111 568 102C588 77 633 61 666 69C689 73 701 89 701 113C701 122 701 122 711 114C746 82 796 68 870 70C964 73 1014 101 1029 160C1033 173 1033 173 1037 162C1061 104 1122 70 1203 70C1259 70 1301 84 1317 108C1323 117 1323 118 1323 56L1322 0L1409 0L1496 0L1496 10C1496 15 1496 33 1495 50C1493 112 1492 108 1502 99C1545 60 1628 62 1660 103C1676 123 1682 146 1686 198C1694 303 1710 359 1750 419C1762 437 1761 435 1754 442C1724 470 1668 487 1624 481ZM1333 316C1332 311 1331 296 1330 282C1329 269 1327 240 1326 219C1324 168 1325 170 1319 181C1311 197 1293 220 1287 222C1282 223 1280 221 1272 215C1225 176 1180 193 1182 248C1185 308 1243 325 1293 281C1303 272 1304 272 1310 283C1318 297 1324 309 1328 316C1330 322 1332 325 1333 325C1333 325 1333 321 1333 316ZM862 307C894 291 894 207 862 192C839 181 816 203 812 239C806 287 832 322 862 307ZM226 300C240 294 249 273 249 249C249 188 189 183 182 244C177 283 200 311 226 300ZM1891 204C1897 200 1894 177 1885 165C1877 153 1861 152 1851 162C1840 173 1837 200 1846 205C1850 207 1888 206 1891 204Z"/></svg></a>
+    <nav aria-label="Secciones"><a href="#como">Cómo funciona</a><a href="#zonas">Zonas</a><a href="#empresas">Hoteles y consultorios</a><a href="#precios">Precios</a></nav>
+  </header>
+  <div class="words">
+    <h1>Lavamos tu ropa y la secamos al sol.</h1>
+    <p class="offer">Lavandería a domicilio en Rosario. La pasamos a buscar y en 48 horas te la devolvemos doblada. Desde $9.500 la bolsa.</p>
+  </div>
+  <div class="order">
+    <a class="cta" href="#pedido">
+      <span><strong>Pasen a buscarla</strong><span>Hoy, de 18 a 20</span></span>
+      <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 15h22M17 6l9 9-9 9"/></svg>
+    </a>
+    <p class="today">Pasamos de lunes a sábado.</p>
+  </div>
+</div>
+<section class="trip" id="como" aria-label="Cómo funciona">
+  <div class="stage">
+    <article class="moment seen">
+      <picture><source media="(min-width: 840px)" srcset="assets/retiro-wide.webp"><img src="assets/retiro-tall.webp" alt="Una vecina entrega su bolsa amarilla en la puerta de su casa."></picture>
+      <div><h2>Tocamos timbre y nos la llevamos.</h2><p>Metés todo en la bolsa, sin separar nada. La primera bolsa te la damos nosotros.</p></div>
+    </article>
+    <article class="moment">
+      <picture><source media="(min-width: 840px)" srcset="assets/terraza-wide.webp"><img src="assets/terraza-tall.webp" alt="Una terraza de Rosario llena de sogas con ropa al sol."></picture>
+      <div><h2>La colgamos en la terraza.</h2><p>Cada bolsa se lava sola, sin mezclarse con la de nadie, y se seca al sol y al viento.</p></div>
+    </article>
+    <article class="moment">
+      <picture><source media="(min-width: 840px)" srcset="assets/vuelta-wide.webp"><img src="assets/vuelta-tall.webp" alt="Alguien huele la ropa limpia recién llegada, en su cocina."></picture>
+      <div><h2>Vuelve doblada y con olor a limpio.</h2><p>Te la llevamos a tu casa, lista para guardar en el placard.</p></div>
+    </article>
+    <img class="sheet" src="assets/sabana.webp" alt="">
+    <p class="hours" aria-hidden="true"><b>0</b> <small>hs</small></p>
+  </div>
+</section>
+<section class="prices" id="precios">
+  <h2>Pagás la bolsa, no la prenda.</h2>
+  <div class="bags" style="--bags:1" aria-hidden="true"><img src="assets/bolsa.webp" alt=""><img class="away" src="assets/bolsa.webp" alt=""><img class="away" src="assets/bolsa.webp" alt=""><img class="away" src="assets/bolsa.webp" alt=""></div>
+  <div class="count"><button type="button" data-step="-1" aria-label="Una bolsa menos">−</button><output><strong>$9.500</strong><span>1 bolsa</span></output><button type="button" data-step="1" aria-label="Una bolsa más">+</button></div>
+  <dl class="list"><div><dt>En cada bolsa entran</dt><dd>unas 30 prendas</dd></div><div><dt>Acolchado de dos plazas</dt><dd>$8.000</dd></div><div><dt>Camisa planchada</dt><dd>$1.800</dd></div><div><dt>Retiro y entrega</dt><dd>incluidos</dd></div></dl>
+</section>
+<section class="zones" id="zonas">
+  <picture><img src="assets/marca-triciclo.webp" alt="El triciclo amarillo de Broche estacionado en una calle de Rosario."></picture>
+  <div>
+    <h2>¿En qué barrio vivís?</h2>
+    <div class="names" role="radiogroup" aria-label="Barrio"><label><input type="radio" name="zone-name" value="Centro" data-hours="18 a 20">Centro</label><label><input type="radio" name="zone-name" value="Pichincha" data-hours="18 a 20">Pichincha</label><label><input type="radio" name="zone-name" value="Martin" data-hours="18 a 20">Martin</label><label><input type="radio" name="zone-name" value="Abasto" data-hours="17 a 19">Abasto</label><label><input type="radio" name="zone-name" value="Echesortu" data-hours="17 a 19">Echesortu</label><label><input type="radio" name="zone-name" value="Refinería" data-hours="19 a 21">Refinería</label><label><input type="radio" name="zone-name" value="Arroyito" data-hours="19 a 21">Arroyito</label><label><input type="radio" name="zone-name" value="Alberdi" data-hours="9 a 11">Alberdi</label><label><input type="radio" name="zone-name" value="Fisherton" data-hours="9 a 11">Fisherton</label><label><input type="radio" name="zone-name" value="Tablada" data-hours="16 a 18">Tablada</label></div>
+    <p class="when" aria-live="polite"></p>
+  </div>
+</section>
+<section class="week" id="pedido">
+  <h2>¿Qué día pasamos?</h2>
+  <fieldset class="days">
+    <legend class="hidden">Día de retiro</legend>
+    <svg class="rope" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0Q350 200 700 0"/><path d="M0 0Q350 200 700 0"/></svg>
+    <svg class="rope" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0Q350 200 700 0"/><path d="M0 0Q350 200 700 0"/></svg>
+    <div class="line"></div>
+  </fieldset>
+  <div>
+    <p class="result" aria-live="polite"></p>
+    <form class="order-form" novalidate>
+      <label>Calle y número<input name="street" autocomplete="street-address" placeholder="Salta 2140, 3.º B"></label>
+      <label>Barrio<select name="zone"></select></label>
+      <label>WhatsApp<input name="phone" type="tel" autocomplete="tel" placeholder="341 555 0142"></label>
+      <button class="cta"><span><strong>Pasen a buscarla</strong><span></span></span><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 15h22M17 6l9 9-9 9"/></svg></button>
+      <p class="wrong" role="alert"></p>
+    </form>
+    <div class="done" role="status" hidden><svg viewBox="6 14 200 166" aria-hidden="true"><g transform="rotate(20 118 60)"><path fill="#E2361B" d="M114 30L166 43L196 45Q203 45.5 203 52V58.4H168L122 50ZM114 90L166 77L196 75Q203 74.5 203 68V61.6H168L122 70Z"/><circle cx="165" cy="60" r="10.5" fill="#FFFDF6"/><circle cx="165" cy="60" r="4.8" fill="#E2361B"/></g>
+<path fill="#2A1023" d="M134 56C134 76 140 84 140 108C140 134 118 150 88 150C56 150 34 130 34 100C34 60 66 16 102 16C121 16 134 34 134 56ZM6 74H50V104H6ZM64 140H80V178H64ZM98 140H114V178H98Z"/><circle cx="108" cy="48" r="8.5" fill="#FFFDF6"/></svg><strong></strong><p></p><button type="button">Cambiar algo</button></div>
+  </div>
+</section>
+<section class="trade" id="empresas">
+  <picture><img src="assets/hotel.webp" alt="Un carro con toallas y sábanas blancas dobladas en el pasillo de un hotel."></picture>
+  <div><h2>También para hoteles y consultorios.</h2><p>Lavamos sábanas, toallas y guardapolvos por kilo. Pasamos todos los días a la misma hora y hacemos factura A.</p><a href="mailto:hola@broche.example?subject=Presupuesto">Pedir presupuesto</a></div>
+</section>
+<section class="doubts" id="dudas">
+  <div class="lone" aria-hidden="true"><svg class="rope" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0Q350 200 700 0"/><path d="M0 0Q350 200 700 0"/></svg><img src="assets/media-sola.webp" alt=""></div>
+  <h2>Antes de darnos tus medias</h2>
+  <dl>
+    <div><dt>¿Y si llueve?</dt><dd>No colgamos. Esperamos al primer día de sol y te avisamos cuándo vuelve.</dd></div>
+    <div><dt>¿Se mezcla con la de otros?</dt><dd>Nunca. Una bolsa, un lavado. Lo rojo va aparte, por las dudas.</dd></div>
+    <div><dt>¿Y si arruinan algo?</dt><dd>Lo pagamos. Nos avisás dentro de la semana y con una foto alcanza.</dd></div>
+    <div><dt>¿Y si falta una media?</dt><dd>La buscamos hasta que aparezca. Mientras tanto, cuidá a la otra.</dd></div>
+  </dl>
+</section>
+</main>
+<footer class="end">
+  <svg viewBox="0 0 2110 490" role="img" aria-label="Broche"><path class="word" fill="#2A1023" d="M1902 486C1794 479 1714 388 1698 255C1685 142 1739 75 1848 68C1948 62 2021 108 2033 186C2045 254 2012 280 1907 284C1877 285 1878 285 1881 292C1893 315 1933 327 1968 318C1991 311 2007 300 2027 277C2034 270 2035 270 2087 343C2106 369 2105 367 2101 377C2077 442 1988 492 1902 486ZM1624 481C1571 473 1543 412 1532 278C1530 242 1523 229 1509 229C1493 229 1490 257 1501 322C1507 356 1516 389 1527 416C1530 423 1533 431 1534 434L1536 439L1533 442C1514 463 1456 480 1414 478C1373 475 1360 464 1350 418C1347 405 1345 401 1344 404C1327 452 1258 485 1188 479C1108 472 1055 426 1033 344C1030 332 1028 329 1028 333C1008 420 961 465 876 477C741 495 648 416 651 284C652 259 653 253 657 233C660 221 660 221 652 231C640 245 635 247 621 242C602 236 592 240 588 255C581 279 595 353 619 415C625 433 625 433 616 439C570 466 478 477 441 458C415 445 411 432 409 358C406 294 406 293 402 314C379 428 287 487 150 477C55 470 7 437 1 375C0 365 1 7 2 2L2 0L92 -0C167 -0 182 0 183 1C183 2 183 12 182 24C180 76 179 103 179 104C180 104 183 102 186 99C207 79 232 71 270 71C330 70 369 93 392 142L396 150L397 143C397 139 397 128 396 119C394 91 395 86 401 80C407 74 406 74 482 74L550 74L554 77C560 80 561 85 561 97C561 110 561 111 568 102C588 77 633 61 666 69C689 73 701 89 701 113C701 122 701 122 711 114C746 82 796 68 870 70C964 73 1014 101 1029 160C1033 173 1033 173 1037 162C1061 104 1122 70 1203 70C1259 70 1301 84 1317 108C1323 117 1323 118 1323 56L1322 0L1409 0L1496 0L1496 10C1496 15 1496 33 1495 50C1493 112 1492 108 1502 99C1545 60 1628 62 1660 103C1676 123 1682 146 1686 198C1694 303 1710 359 1750 419C1762 437 1761 435 1754 442C1724 470 1668 487 1624 481ZM1333 316C1332 311 1331 296 1330 282C1329 269 1327 240 1326 219C1324 168 1325 170 1319 181C1311 197 1293 220 1287 222C1282 223 1280 221 1272 215C1225 176 1180 193 1182 248C1185 308 1243 325 1293 281C1303 272 1304 272 1310 283C1318 297 1324 309 1328 316C1330 322 1332 325 1333 325C1333 325 1333 321 1333 316ZM862 307C894 291 894 207 862 192C839 181 816 203 812 239C806 287 832 322 862 307ZM226 300C240 294 249 273 249 249C249 188 189 183 182 244C177 283 200 311 226 300ZM1891 204C1897 200 1894 177 1885 165C1877 153 1861 152 1851 162C1840 173 1837 200 1846 205C1850 207 1888 206 1891 204Z"/></svg>
+  <div class="lone pair" aria-hidden="true"><svg class="rope" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0Q350 200 700 0"/><path d="M0 0Q350 200 700 0"/></svg><img src="assets/prenda-medias.webp" alt=""></div>
+  <div><h2>Las medias vuelven de a dos.</h2><ul><li><a href="#como">Cómo funciona</a></li><li><a href="#precios">Precios</a></li><li><a href="#zonas">Zonas</a></li><li><a href="#empresas">Hoteles y consultorios</a></li><li><a href="#pedido">Pedir el retiro</a></li></ul></div>
+  <p class="note">Broche no existe: es una página de muestra y los pedidos no se envían. El pronóstico sale de <a href="https://open-meteo.com/">Open-Meteo</a>.</p>
+</footer>
+<script type="module" src="wind.js"></script>
+<script type="module" src="page.js"></script>
+</body>
+</html>
